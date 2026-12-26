@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-surface-700 bg-surface-900 shadow-[0_1px_0_0_rgba(255,255,255,0.03)_inset];
+  }
+  .card-title {
+    @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-400;
+  }
+  .num {
+    @apply font-mono tabular-nums;
+  }
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #2d3748; border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+.recharts-tooltip-cursor { fill: rgba(148, 163, 184, 0.06); }
